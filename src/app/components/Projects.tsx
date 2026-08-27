@@ -50,7 +50,7 @@ export function Projects() {
         "Real-time content updates and digital branding",
       ],
       github: "https://github.com/PPIAIU/project-website",
-      demo: "https://ppi-aiu-official-329f2da69d7b.herokuapp.com",
+      demo: "https://ppi-aiu.vercel.app/",
       color: "bg-green-400",
     },
     {
@@ -122,7 +122,7 @@ export function Projects() {
         "Identified future top-growth destinations",
       ],
       github: "https://github.com/waltercoy/tourism-ml-project",
-      demo: "https://github.com/waltercoy/tourism-ml-project",
+      demo: "https://public.tableau.com/shared/GNHRR7JYY?:display_count=n&:origin=viz_share_link",
       color: "bg-yellow-400",
     },
     {
